@@ -1,0 +1,1 @@
+Version 4 adds Why Choose Us, Newsletter, improved styling and portfolio.
