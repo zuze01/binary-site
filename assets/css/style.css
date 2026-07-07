@@ -12,6 +12,16 @@
 
     transition:.35s;
 
+    z-index:1030;
+
+}
+
+html {
+    scroll-padding-top:90px;
+}
+
+body {
+    padding-top:90px;
 }
 
 .brand-logo{
@@ -124,7 +134,9 @@
 
     overflow:hidden;
 
-    min-height:100vh;
+    min-height:calc(100vh - 90px);
+
+    padding-top:90px;
 
     display:flex;
 
@@ -266,16 +278,6 @@
 
 }
 
-.nav-link{
-    color:white !important;
-    font-weight:500;
-    margin-left:15px;
-}
-
-.nav-link:hover{
-    color:var(--secondary) !important;
-}
-
 .navbar-brand{
     font-size:28px;
 }
@@ -284,6 +286,10 @@
 .hero{
 
     text-align:center;
+
+    padding-top:110px;
+
+    padding-bottom:60px;
 
 }
 
@@ -295,7 +301,27 @@
 
 .hero-image{
 
-    margin-top:50px;
+    margin-top:30px;
+
+}
+
+.navbar-collapse .nav-link{
+
+    margin-left:0;
+
+    padding:12px 0;
+
+}
+
+.navbar-collapse .btn-consult{
+
+    width:100%;
+
+    text-align:center;
+
+    padding:12px 0;
+
+    margin-top:10px;
 
 }
 
@@ -303,15 +329,39 @@
 
 @media(max-width:576px){
 
+.hero{
+
+    padding-top:100px;
+
+    padding-bottom:50px;
+
+}
+
 .hero-title{
 
     font-size:32px;
 
 }
 
+.navbar-collapse .btn-consult{
+
+    padding:10px 0;
+
+}
+
+}
+
 .hero-text{
 
     font-size:16px;
+
+    max-width:100%;
+
+}
+
+.hero-badge{
+
+    padding:10px 20px;
 
 }
 
@@ -1189,15 +1239,11 @@ color:white;
 
     border-radius:25px;
 
-    box-shadow:0 35px 80px rgba(0,0,0,.45);
+    border:6px solid white;
+
+    box-shadow:0 40px 80px rgba(0,0,0,.45);
 
     transition:.4s;
-
-}
-
-.hero-image:hover{
-
-    transform:translateY(-10px);
 
 }
 
@@ -1243,10 +1289,6 @@ color:white;
     box-shadow:
     0 40px 80px rgba(0,0,0,.45);
 
-}
-.hero{
-    position:relative;
-    overflow:hidden;
 }
 
 .hero-circle{
